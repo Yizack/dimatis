@@ -14,7 +14,7 @@ export default [
     mm: 4,
     ss: 0,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "47m4ouplzx0qf89kvlb6a",
       rlkey: "svvmccskiobofgsi8bw7xnue1"
@@ -55,7 +55,7 @@ export default [
     mm: 4,
     ss: 0,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "374hyz8fw4lfegch2ul16",
       rlkey: "cstzvh0m9zxoi1k0p9aezh1bm"
@@ -95,7 +95,7 @@ export default [
     mm: 4,
     ss: 11,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "lz8u9mngbn8z1n6caf1bg",
       rlkey: "8lsqmjxtw5hp9r37f631cpnlv"
@@ -135,7 +135,7 @@ export default [
     mm: 3,
     ss: 46,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "vtv3dc9r3xa3wb1tm106d",
       rlkey: "jaedyl4e5skk4zhedbna0515s"
@@ -175,7 +175,7 @@ export default [
     mm: 3,
     ss: 23,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "vpe40s486fcbf9hhnja26",
       rlkey: "gw9epd74i6z5x6u8hcuanwid5"
@@ -215,7 +215,7 @@ export default [
     mm: 4,
     ss: 4,
     album: "The Instrumentals",
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     dropbox: {
       id: "8j5axsjutasknuoejku0d",
       rlkey: "kkz4rzfhscamgqy1banyy2ifb"
