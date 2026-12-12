@@ -57,7 +57,6 @@ const trackSchemaOrg = computed(() => ({
 useSeoMeta({
   title: `${track.value.title} by ${track.value.artists}`,
   description: track.value.description,
-  keywords: `release, ${track.value.title}, ${track.value.genre}, play, stream, download, fanlink`,
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/tracks/${track.value.id}`,
   ogType: "website",

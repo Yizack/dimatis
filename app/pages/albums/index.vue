@@ -2,7 +2,6 @@
 useSeoMeta({
   title: `Albums | ${SITE.name}`,
   description: `All ${SITE.name} albums`,
-  keywords: "albums, playlist, discography, ep, duration, artists",
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/albums`,
   ogType: "website",

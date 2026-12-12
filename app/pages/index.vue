@@ -2,7 +2,6 @@
 useSeoMeta({
   title: SITE.name,
   description: SITE.meta_description,
-  keywords: SITE.keywords,
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/`,
   ogType: "website",

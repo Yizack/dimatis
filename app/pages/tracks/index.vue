@@ -72,7 +72,6 @@ watch(filters, () => {
 useSeoMeta({
   title: `Tracks | ${SITE.name}`,
   description: isBetweenYears.value ? `All ${SITE.name} releases from ${filters.value.year}` : `All ${SITE.name} releases`,
-  keywords: "discography, releases, singles, remixes, songs, listen",
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/tracks`,
   ogType: "website",

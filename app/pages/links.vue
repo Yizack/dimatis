@@ -4,7 +4,6 @@ definePageMeta({ layout: false });
 useSeoMeta({
   title: `Links | ${SITE.name}`,
   description: `${SITE.name} links`,
-  keywords: SITE.keywords,
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/links`,
   ogType: "website",

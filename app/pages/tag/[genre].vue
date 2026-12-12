@@ -36,7 +36,6 @@ const more = () => {
 useSeoMeta({
   title: `${genre.value} | ${SITE.name}`,
   description: `${genre.value} music by ${SITE.name}`,
-  keywords: `genre, ${genre.value}, tag, style, electronic`,
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/tag/${param.value}`,
   ogType: "website",

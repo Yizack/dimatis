@@ -2,7 +2,6 @@
 useSeoMeta({
   title: `Licensing | ${SITE.name}`,
   description: `${SITE.name} music licensing`,
-  keywords: "licensing, youtube, monetization, streaming, videos",
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/licensing`,
   ogType: "website",

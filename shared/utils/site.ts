@@ -24,7 +24,6 @@ export const SITE = {
   },
   meta_description: "Dimatis is a Panamanian musician and producer.",
   description: "Panamanian musician and producer",
-  keywords: "dimatis, website, producer, dj, artist, panama, yizack, musician",
   email: "contact@dimatis.music",
   logo: "images/avatars/sq-logo.jpg",
   logoNavbar: "images/logos/logo-navbar.svg",

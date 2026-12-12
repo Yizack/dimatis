@@ -59,7 +59,6 @@ const albumSchemaOrg = computed(() => ({
 useSeoMeta({
   title: `${album.value.title} (${album.value.type}) by ${album.value.artists}`,
   description: album.value.description,
-  keywords: `album, ${album.value.title}, fanlink, download`,
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/albums/${param.value}`,
   ogType: "website",

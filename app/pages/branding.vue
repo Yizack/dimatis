@@ -2,7 +2,6 @@
 useSeoMeta({
   title: `Branding | ${SITE.name}`,
   description: `${SITE.name} music branding`,
-  keywords: "branding, logo, youtube, monetization, streaming, videos",
   // Protocolo Open Graph
   ogUrl: `${SITE.url}/branding`,
   ogType: "website",
