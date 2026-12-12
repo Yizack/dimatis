@@ -14,7 +14,7 @@ export default [
       "traveler-in-time-instrumental",
       "call-out-instrumental"
     ],
-    art: "the-instrumentals",
+    art: "the-instrumentals-album",
     type: "Album",
     date: "2026-06-19T00:00:00.000",
     person: [
