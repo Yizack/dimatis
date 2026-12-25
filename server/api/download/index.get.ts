@@ -1,3 +1,5 @@
+import { createError, defineEventHandler, getValidatedQuery, sendRedirect } from "nuxt/server";
+
 import tracksData from "~/assets/data/tracks";
 import albumsData from "~/assets/data/albums";
 

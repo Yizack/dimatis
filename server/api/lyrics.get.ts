@@ -1,9 +1,13 @@
-export default defineCachedEventHandler(async (event) => {
+import { defineCachedHandler } from "nitro/cache";
+import { useKV } from "nitro/kv";
+import { createError, getQuery, getValidatedQuery } from "nuxt/server";
+
+export default defineCachedHandler(async (event) => {
   const { track } = await getValidatedQuery(event, z.object({
     track: z.string()
   }).parse);
 
-  const lyrics = await useStorage("assets/server/lyrics").getItemRaw(track + ".txt");
+  const lyrics = await useKV("assets/server/lyrics").getItemRaw(track + ".txt");
 
   if (!lyrics) {
     throw createError({
@@ -12,7 +16,7 @@ export default defineCachedEventHandler(async (event) => {
     });
   }
 
-  setResponseHeader(event, "Content-Type", "text/plain");
+  event.res.headers.set("Content-Type", "text/plain");
   return normalizeLyrics(lyrics.toString());
 }, {
   swr: false,

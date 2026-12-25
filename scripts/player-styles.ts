@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { getAverageColor } from "fast-average-color-node";
-import tracks from "../app/assets/data/tracks";
+import tracks from "../app/assets/data/tracks.ts";
 
 const colors = {} as Record<string, string>;
 const css = { content: "" };

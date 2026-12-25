@@ -66,13 +66,7 @@ useSeoMeta({
   ogImageWidth: 500,
   ogImageHeight: 500,
   ogImageAlt: `${track.value.title} by ${track.value.artists}`,
-  ogDescription: track.value.description,
-  // Twitter Card
-  twitterCard: "summary",
-  twitterImage: `${SITE.url}/images/${track.value.art || track.value.id}.jpg`,
-  twitterTitle: `${track.value.title} by ${track.value.artists}`,
-  twitterDescription: track.value.description,
-  twitterSite: `@${SITE.twitter}`
+  ogDescription: track.value.description
 });
 
 useHead({
@@ -95,7 +89,7 @@ const showFullLyrics = ref<boolean>(false);
 
 if (existLyrics) {
   const { data: lyricsData } = await useFetch("/api/lyrics", {
-    params: { track: track.value.id },
+    query: { track: track.value.id },
     getCachedData: (key, nuxtApp) => nuxtApp.payload.data[key]
   });
   lyrics.value = lyricsData.value;

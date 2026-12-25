@@ -68,13 +68,7 @@ useSeoMeta({
   ogImageWidth: "500",
   ogImageHeight: "500",
   ogImageAlt: `${album.value.title} (${album.value.type}) by ${album.value.artists}`,
-  ogDescription: album.value.description,
-  // Twitter Card
-  twitterCard: "summary_large_image",
-  twitterImage: `${SITE.url}/images/${album.value.art}.jpg`,
-  twitterTitle: `${album.value.title} (${album.value.type}) by ${album.value.artists}`,
-  twitterDescription: album.value.description,
-  twitterSite: `@${SITE.twitter}`
+  ogDescription: album.value.description
 });
 
 useHead({

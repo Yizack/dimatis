@@ -1,4 +1,4 @@
-import { SITE } from "../shared/utils/site";
+import { SITE } from "../shared/utils/site.ts";
 
 export default defineNuxtConfig({
   modules: [
@@ -126,6 +126,7 @@ export default defineNuxtConfig({
 
   sitemap: {
     discoverImages: false,
+    zeroRuntime: true,
     sources: ["/api/__sitemap__/urls"],
     defaults: { priority: 0.8 },
     urls: [

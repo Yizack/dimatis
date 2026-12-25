@@ -32,34 +32,37 @@
   "dependencies": {
     "@glidejs/glide": "^3.7.1",
     "@iconify-json/fa6-brands": "^1.2.6",
-    "@iconify-json/tabler": "^1.2.50",
+    "@iconify-json/tabler": "^1.2.54",
     "@libsql/client": "^0.18.0",
     "@nuxt/icon": "^2.6.5",
-    "@nuxthub/core": "^0.10.15",
+    "@nuxthub/core": "^0.10.17",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/sitemap": "^9.4.0",
+    "@nuxtjs/sitemap": "^9.4.1",
     "@vueuse/core": "^15.1.0",
     "bootstrap": "^5.3.9",
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4",
     "fast-average-color-node": "^4.0.0",
-    "nuxt": "^4.7.1",
+    "nitro": "^3.0.26122300",
+    "nuxt": "5.0.0-alpha.1",
     "nuxt-musicfyplayer": "^2.1.11",
     "sass-embedded": "^1.109.0",
+    "vue-router": "^5.7.7",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint": "^1.17.0",
     "@types/bootstrap": "^5.2.11",
     "@types/glidejs__glide": "^3.6.6",
     "@types/node": "^26.6.12",
     "@yizack/eslint-config": "^0.0.7",
     "eslint": "^10.17.0",
-    "stylelint": "^18.2.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-standard-scss": "^18.0.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.173.1"
+    "vue-tsc": "^3.4.4",
+    "wrangler": "^4.177.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }

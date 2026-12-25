@@ -1,5 +1,8 @@
-export default defineCachedEventHandler(async (event) => {
-  const { fourthwall } = useRuntimeConfig(event);
+import { defineCachedHandler } from "nitro/cache";
+import { useRuntimeConfig } from "nuxt/server";
+
+export default defineCachedHandler(async () => {
+  const { fourthwall } = useRuntimeConfig();
 
   const response = await $fetch<{ results: FourthwallProduct[] }>("https://api.fourthwall.com/open-api/v1.0/products", {
     headers: {

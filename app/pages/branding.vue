@@ -11,13 +11,7 @@ useSeoMeta({
   ogImage: `${SITE.url}/${SITE.cover}`,
   ogImageWidth: 750,
   ogImageHeight: 375,
-  ogImageAlt: `${SITE.name} cover image`,
-  // Protocolo Twitter
-  twitterCard: "summary_large_image",
-  twitterSite: `@${SITE.twitter}`,
-  twitterTitle: `Branding | ${SITE.name}`,
-  twitterDescription: `${SITE.name} music branding`,
-  twitterImage: `${SITE.url}/${SITE.cover}`
+  ogImageAlt: `${SITE.name} cover image`
 });
 
 useHead({

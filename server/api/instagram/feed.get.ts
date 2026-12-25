@@ -1,5 +1,8 @@
-export default defineCachedEventHandler(async (event) => {
-  const { instagram } = useRuntimeConfig(event);
+import { defineCachedHandler } from "nitro/cache";
+import { useRuntimeConfig } from "nuxt/server";
+
+export default defineCachedHandler(async () => {
+  const { instagram } = useRuntimeConfig();
 
   const instagramFeed = new InstagramFeed(instagram.accessToken);
   await instagramFeed.refreshAccessToken();

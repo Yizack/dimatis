@@ -1,3 +1,5 @@
+import { createError } from "nuxt/server";
+
 export class SpotifyAPI {
   apiURL: string;
   apiTokenURL: string;

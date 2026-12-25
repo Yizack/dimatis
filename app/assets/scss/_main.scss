@@ -1,15 +1,4 @@
-@font-face {
-  font-family: ebrima;
-  src: url("/fonts/Ebrima.woff2") format("woff2");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: ebrima;
-  font-weight: 500;
-  src: url("/fonts/EbrimaBd.woff2") format("woff2");
-  font-display: swap;
-}
+@use "fonts";
 
 $white: #f7f7f7;
 $dimatis-bg: #292929;
@@ -32,7 +21,11 @@ $body: #151515;
   --bs-white-rgb: #{to-rgb($white)};
 
   scrollbar-width: auto;
-  scroll-behavior: unset;
+  scroll-behavior: smooth;
+}
+
+*[id] {
+  scroll-margin-top: 55px;
 }
 
 body {

@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import tracks from "../app/assets/data/tracks";
-import albums from "../app/assets/data/albums";
+import tracks from "../app/assets/data/tracks.ts";
+import albums from "../app/assets/data/albums.ts";
 
 const dataPath = fileURLToPath(new URL("./../public/data", import.meta.url));
 await mkdir(dataPath, { recursive: true }).catch((e) => {

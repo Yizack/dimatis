@@ -1,4 +1,7 @@
-export default defineCachedEventHandler(async (event) => {
+import { defineCachedHandler } from "nitro/cache";
+import { createError, getQuery, getValidatedQuery } from "nuxt/server";
+
+export default defineCachedHandler(async (event) => {
   const { file } = await getValidatedQuery(event, z.object({
     file: z.string()
   }).parse);
