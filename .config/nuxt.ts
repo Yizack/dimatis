@@ -1,8 +1,6 @@
 import { SITE } from "../shared/utils/site";
 
 export default defineNuxtConfig({
-  // future: { compatibilityVersion: 4 },
-
   modules: [
     "@nuxthub/core",
     "@nuxtjs/color-mode",
@@ -90,20 +88,13 @@ export default defineNuxtConfig({
     typedPages: true
   },
 
-  compatibilityDate: "2025-07-16",
+  compatibilityDate: "2026-12-25",
 
   nitro: {
     prerender: {
       autoSubfolderIndex: false,
       crawlLinks: false,
       routes: ["/sitemap.xml", "/branding", "/licensing", "/links", "/shop/legado"]
-    },
-    cloudflare: {
-      pages: {
-        routes: {
-          exclude: ["/images/*", "/data/*", "/fonts/*", "/licenses/*"]
-        }
-      }
     }
   },
 

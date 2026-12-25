@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "dimatis",
-  "compatibility_date": "2025-08-24",
+  "compatibility_date": "2026-12-25",
   "main": ".output/server/index.mjs",
   "compatibility_flags": ["nodejs_compat"],
   "routes": [
@@ -25,7 +25,7 @@
   "kv_namespaces": [
     {
       "binding": "CACHE",
-      "id": "5cdc786a8a6f41aeb918d13a9cc030f4",
+      "id": "5cdc786a8a6f41aeb918d13a9cc030f4"
     }
   ]
 }
