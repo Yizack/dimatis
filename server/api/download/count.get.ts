@@ -22,6 +22,7 @@ export default defineCachedHandler(async (event) => {
   swr: false,
   group: "api",
   name: "download-count",
+  allowQuery: ["file"],
   getKey: event => getQuery(event).file as string,
   maxAge: 86400, // 1 day cache
   shouldBypassCache: () => !!import.meta.dev

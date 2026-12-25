@@ -22,6 +22,7 @@ export default defineCachedHandler(async (event) => {
   swr: false,
   group: "api",
   name: "lyrics",
+  allowQuery: ["track"],
   getKey: event => getQuery(event).track as string,
   maxAge: 86400 * 30 * 6 // 6 months cache
 });
